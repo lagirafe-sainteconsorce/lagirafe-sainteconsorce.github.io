@@ -1,3 +1,21 @@
+- date: 2026-12-11
+  date_lisible: Vendredi 11 Décembre 2026
+  type: rencontre
+  titre: "Soirée spéciale étudiants"
+  texte: |
+    À partir de 18h30
+- date: 2026-12-09
+  date_lisible: Mercredi 9 Décembre 2026
+  type: rencontre
+  titre: "Assemblée Générale"
+  texte: |
+    AG à partir de 20h
+- date: 2026-12-04
+  date_lisible: Vendredi 4 Décembre 2026
+  type: concert
+  titre: "Scène ouverte"
+  texte: |
+    🎸 Scène ouverte à la salle d'animation à partir de 19h, venez avec votre bonnet ! 🎤 
 - date: 2026-11-27
   date_lisible: Vendredi 27 Novembre 2026
   type: concert
