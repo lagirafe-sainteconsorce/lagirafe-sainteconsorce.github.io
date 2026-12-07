@@ -6,7 +6,7 @@
     À partir de 18h30
 - date: 2026-12-09
   date_lisible: Mercredi 9 Décembre 2026
-  type: rencontre
+  type: association
   titre: "Assemblée Générale"
   texte: |
     AG à partir de 20h
@@ -15,7 +15,7 @@
   type: concert
   titre: "Scène ouverte"
   texte: |
-    🎸 Scène ouverte à la salle d'animation à partir de 19h, venez avec votre bonnet ! 🎤 
+    🎸 Scène ouverte à la salle d'animation à partir de 19h, venez avec votre bonnet ! 🎤
 - date: 2026-11-27
   date_lisible: Vendredi 27 Novembre 2026
   type: concert
@@ -248,7 +248,7 @@
   texte: |
     L'Assemblée Générale se tiendra au siège de l'association, 21 rue Antoine Brun. Venez nombreux. Un pot sera offert par l'association à l'issu de l'AG. 
 - date: 2024-12-06
-  date_lisible: Vendredi 6 décembre 2025
+  date_lisible: Vendredi 6 décembre 2024
   type: concert
   titre: "SCÈNE OUVERTE #5"
   texte: |
